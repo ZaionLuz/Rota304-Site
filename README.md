@@ -2,7 +2,7 @@
 
 Landing page do restaurante **Rota 304**, uma parada de estrada que vai do café da manhã ao churrasco. Projeto feito para um amigo, dono do restaurante.
 
-**[Ver o site ↗](https://zaionluz.github.io/Rota304---Site/)**
+**[Ver o site ↗](https://zaionluz.github.io/Rota304-Site/)**
 
 ## Seções
 
@@ -14,7 +14,7 @@ Landing page do restaurante **Rota 304**, uma parada de estrada que vai do café
 
 ## Tecnologias
 
-HTML e CSS em um único arquivo, sem dependências nem etapa de build. Publicado no GitHub Pages.
+HTML, CSS e JavaScript em um único arquivo, sem dependências nem etapa de build. Publicado no GitHub Pages.
 
 ## Como ver localmente
 
